@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio de projetos de desenvolvimento web. Sites, sistemas e automacoes.">
+    <title>Portfolio | Dev Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;550;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">dev<span>.</span>studio</a>
+            <nav id="nav">
+                <a href="index.html">Home</a>
+                <a href="services.html">Servicos</a>
+                <a href="portfolio.html" class="active">Portfolio</a>
+                <a href="about.html">Sobre</a>
+                <a href="contact.html">Contato</a>
+            </nav>
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" style="min-height: auto; padding: 80px 0;">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="fade-in">Portfolio</h1>
+                    <p class="hero-text fade-in">Projetos que mostram como transformo requisitos em solucoes funcionais. Cada caso com seu contexto e desafios especificos.</p>
+                </div>
+            </div>
+        </section>
+
+        <section style="padding-top: 0;">
+            <div class="container">
+                <div class="portfolio-grid">
+                    <article class="project-card fade-in">
+                        <div class="project-image">
+                            <div class="project-image-placeholder"><span>01</span></div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-type">Sistema Web</span>
+                            <h3>Painel de gestao financeira</h3>
+                            <p>Sistema completo para controle de fluxo de caixa de uma rede de lojas. Dashboard em tempo real, relatorios automatizados e integracao com sistema bancario para conciliacao automatica.</p>
+                            <div style="margin: 20px 0; padding: 16px; background: var(--bg-secondary); border-radius: 8px;">
+                                <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 8px;">Desafio principal:</p>
+                                <p style="font-size: 0.9rem;">Consolidar dados de 12 unidades com atualizacao em tempo real, mantendo performance mesmo com alto volume de transacoes.</p>
+                            </div>
+                            <div class="project-stack">
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>PostgreSQL</span>
+                                <span>WebSocket</span>
+                                <span>Docker</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card fade-in">
+                        <div class="project-image">
+                            <div class="project-image-placeholder"><span>02</span></div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-type">Site institucional</span>
+                            <h3>Portal corporativo - escritorio de advocacia</h3>
+                            <p>Site institucional com area restrita para clientes, sistema de acompanhamento de processos e blog com conteudo juridico. Painel administrativo customizado para a equipe.</p>
+                            <div style="margin: 20px 0; padding: 16px; background: var(--bg-secondary); border-radius: 8px;">
+                                <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 8px;">Desafio principal:</p>
+                                <p style="font-size: 0.9rem;">Criar uma experiencia que transmitisse credibilidade e profissionalismo, com area de clientes segura e facil de usar.</p>
+                            </div>
+                            <div class="project-stack">
+                                <span>HTML/CSS</span>
+                                <span>JavaScript</span>
+                                <span>PHP</span>
+                                <span>MySQL</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card fade-in">
+                        <div class="project-image">
+                            <div class="project-image-placeholder"><span>03</span></div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-type">Automacao</span>
+                            <h3>Sistema de integracao e-commerce</h3>
+                            <p>Automacao que sincroniza estoque, pedidos e notas fiscais entre loja virtual, ERP e marketplace. Reducao de 95% no tempo de processamento manual de pedidos.</p>
+                            <div style="margin: 20px 0; padding: 16px; background: var(--bg-secondary); border-radius: 8px;">
+                                <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 8px;">Desafio principal:</p>
+                                <p style="font-size: 0.9rem;">Lidar com APIs inconsistentes e criar sistema de fallback robusto para garantir que nenhum pedido fosse perdido.</p>
+                            </div>
+                            <div class="project-stack">
+                                <span>Python</span>
+                                <span>FastAPI</span>
+                                <span>Redis</span>
+                                <span>PostgreSQL</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card fade-in">
+                        <div class="project-image">
+                            <div class="project-image-placeholder"><span>04</span></div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-type">Aplicacao Web</span>
+                            <h3>Plataforma de agendamento</h3>
+                            <p>Sistema de agendamento online para clinica medica. Integracao com calendario, lembretes automaticos por WhatsApp e painel de gestao com metricas de ocupacao.</p>
+                            <div style="margin: 20px 0; padding: 16px; background: var(--bg-secondary); border-radius: 8px;">
+                                <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 8px;">Desafio principal:</p>
+                                <p style="font-size: 0.9rem;">Gerenciar disponibilidade de multiplos profissionais com regras complexas de horario e evitar conflitos de agendamento.</p>
+                            </div>
+                            <div class="project-stack">
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>MongoDB</span>
+                                <span>Twilio</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card fade-in">
+                        <div class="project-image">
+                            <div class="project-image-placeholder"><span>05</span></div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-type">Dashboard</span>
+                            <h3>Painel de analytics para SaaS</h3>
+                            <p>Dashboard de metricas para plataforma SaaS B2B. Visualizacao de dados de uso, churn, MRR e cohort analysis. Exportacao automatica de relatorios para stakeholders.</p>
+                            <div style="margin: 20px 0; padding: 16px; background: var(--bg-secondary); border-radius: 8px;">
+                                <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 8px;">Desafio principal:</p>
+                                <p style="font-size: 0.9rem;">Processar grande volume de eventos em tempo real sem impactar a performance do produto principal.</p>
+                            </div>
+                            <div class="project-stack">
+                                <span>TypeScript</span>
+                                <span>React</span>
+                                <span>ClickHouse</span>
+                                <span>Kafka</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card fade-in">
+                        <div class="project-image">
+                            <div class="project-image-placeholder"><span>06</span></div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-type">API</span>
+                            <h3>Gateway de pagamentos</h3>
+                            <p>API unificada que abstrai multiplos gateways de pagamento. Sistema de retry inteligente, fallback automatico e dashboard de monitoramento de transacoes.</p>
+                            <div style="margin: 20px 0; padding: 16px; background: var(--bg-secondary); border-radius: 8px;">
+                                <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 8px;">Desafio principal:</p>
+                                <p style="font-size: 0.9rem;">Garantir alta disponibilidade e consistencia de dados em um sistema critico onde falhas significam perda de receita.</p>
+                            </div>
+                            <div class="project-stack">
+                                <span>Node.js</span>
+                                <span>PostgreSQL</span>
+                                <span>Redis</span>
+                                <span>AWS</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section style="background: var(--bg-secondary);">
+            <div class="container">
+                <div class="contact-wrapper" style="align-items: center;">
+                    <div class="fade-in">
+                        <h2>Tem um projeto em mente?</h2>
+                        <p style="margin-top: 16px; font-size: 1.1rem;">Vamos conversar sobre como posso ajudar a tirar sua ideia do papel.</p>
+                    </div>
+                    <div class="fade-in" style="text-align: right;">
+                        <a href="contact.html" class="btn btn-primary">Falar sobre projeto</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>2024 dev.studio. Todos os direitos reservados.</p>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="services.html">Servicos</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="contact.html">Contato</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="js/animations.js"></script>
+</body>
+</html>

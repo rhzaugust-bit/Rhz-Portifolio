@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Desenvolvimento web profissional. Sites, sistemas e automações sob medida para empresas que valorizam qualidade.">
+    <title>Dev Studio | Desenvolvimento Web Profissional</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;550;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">dev<span>.</span>studio</a>
+            <nav id="nav">
+                <a href="index.html" class="active">Home</a>
+                <a href="services.html">Servicos</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="about.html">Sobre</a>
+                <a href="contact.html">Contato</a>
+            </nav>
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-badge fade-in">Disponivel para novos projetos</div>
+                    <h1 class="fade-in">Transformo ideias em <span class="highlight">solucoes digitais</span> que funcionam</h1>
+                    <p class="hero-text fade-in">Desenvolvimento frontend e backend com foco em resultado. Sites profissionais, sistemas web e automacoes para empresas que precisam de tecnologia confiavel.</p>
+                    <div class="hero-actions fade-in">
+                        <a href="contact.html" class="btn btn-primary">Iniciar projeto</a>
+                        <a href="portfolio.html" class="btn btn-secondary">Ver trabalhos</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <div class="section-header fade-in">
+                    <h2>O que entrego</h2>
+                    <p>Solucoes completas, do conceito a producao. Sem complicacao, sem enrolacao.</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card fade-in">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Frontend</h3>
+                        <p>Interfaces rapidas, responsiveis e acessiveis. Codigo limpo que qualquer dev consegue manter.</p>
+                        <div class="service-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>React</span>
+                        </div>
+                    </div>
+                    <div class="service-card fade-in">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                <line x1="8" y1="21" x2="16" y2="21"></line>
+                                <line x1="12" y1="17" x2="12" y2="21"></line>
+                            </svg>
+                        </div>
+                        <h3>Backend</h3>
+                        <p>APIs robustas e bancos de dados bem estruturados. Sistemas que escalam sem dor de cabeca.</p>
+                        <div class="service-tags">
+                            <span>Node.js</span>
+                            <span>Python</span>
+                            <span>PostgreSQL</span>
+                            <span>REST</span>
+                        </div>
+                    </div>
+                    <div class="service-card fade-in">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                                <path d="M2 17l10 5 10-5"></path>
+                                <path d="M2 12l10 5 10-5"></path>
+                            </svg>
+                        </div>
+                        <h3>Sistemas completos</h3>
+                        <p>Do banco ao deploy. Solucoes integradas que resolvem problemas reais do seu negocio.</p>
+                        <div class="service-tags">
+                            <span>Full Stack</span>
+                            <span>Deploy</span>
+                            <span>CI/CD</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section style="background: var(--bg-secondary);">
+            <div class="container">
+                <div class="section-header fade-in">
+                    <h2>Projetos recentes</h2>
+                    <p>Alguns trabalhos que mostram o padrao de entrega que voce pode esperar.</p>
+                </div>
+                <div class="portfolio-grid">
+                    <article class="project-card fade-in">
+                        <div class="project-image">
+                            <div class="project-image-placeholder"><span>01</span></div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-type">Sistema Web</span>
+                            <h3>Painel de gestao financeira</h3>
+                            <p>Dashboard completo para controle de fluxo de caixa, relatorios automatizados e integracao bancaria.</p>
+                            <div class="project-stack">
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>PostgreSQL</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project-card fade-in">
+                        <div class="project-image">
+                            <div class="project-image-placeholder"><span>02</span></div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-type">Site institucional</span>
+                            <h3>Portal corporativo</h3>
+                            <p>Site institucional com area restrita, blog integrado e painel administrativo customizado.</p>
+                            <div class="project-stack">
+                                <span>HTML/CSS</span>
+                                <span>JavaScript</span>
+                                <span>PHP</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <div style="text-align: center; margin-top: 48px;" class="fade-in">
+                    <a href="portfolio.html" class="btn btn-secondary">Ver todos os projetos</a>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <div class="contact-wrapper" style="align-items: center;">
+                    <div class="fade-in">
+                        <h2>Vamos conversar sobre seu projeto?</h2>
+                        <p style="margin-top: 16px; font-size: 1.1rem;">Sem compromisso. Me conta o que voce precisa e eu digo se consigo ajudar.</p>
+                    </div>
+                    <div class="fade-in" style="text-align: right;">
+                        <a href="contact.html" class="btn btn-primary">Entrar em contato</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>2024 dev.studio. Todos os direitos reservados.</p>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="services.html">Servicos</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="contact.html">Contato</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="js/animations.js"></script>
+</body>
+</html>

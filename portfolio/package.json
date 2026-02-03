@@ -1,0 +1,20 @@
+{
+  "name": "devstudio-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio profissional para desenvolvedor full stack",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js"
+  },
+  "keywords": [
+    "portfolio",
+    "fullstack",
+    "developer"
+  ],
+  "author": "dev.studio",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

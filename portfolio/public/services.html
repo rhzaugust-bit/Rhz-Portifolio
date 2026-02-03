@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Servicos de desenvolvimento web: frontend, backend, sistemas e automacoes.">
+    <title>Servicos | Dev Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;550;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">dev<span>.</span>studio</a>
+            <nav id="nav">
+                <a href="index.html">Home</a>
+                <a href="services.html" class="active">Servicos</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="about.html">Sobre</a>
+                <a href="contact.html">Contato</a>
+            </nav>
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" style="min-height: auto; padding: 80px 0;">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="fade-in">Servicos</h1>
+                    <p class="hero-text fade-in">Desenvolvimento sob medida para cada necessidade. Escolha o que faz sentido pro seu projeto.</p>
+                </div>
+            </div>
+        </section>
+
+        <section style="padding-top: 0;">
+            <div class="container">
+                <div class="services-grid" style="gap: 32px;">
+                    <div class="service-card fade-in" style="padding: 44px;">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Desenvolvimento Frontend</h3>
+                        <p style="margin-bottom: 24px;">Construo interfaces que funcionam em qualquer dispositivo. Codigo semantico, performance otimizada e acessibilidade nao sao extras - sao o basico.</p>
+                        <p style="margin-bottom: 24px;">Trabalho com os fundamentos (HTML, CSS, JavaScript) e frameworks modernos quando o projeto pede. O objetivo e sempre entregar algo que carrega rapido e e facil de manter.</p>
+                        <h4 style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 12px; font-weight: 500;">O que inclui:</h4>
+                        <ul style="color: var(--text-secondary); font-size: 0.95rem; line-height: 2;">
+                            <li>Sites responsivos e landing pages</li>
+                            <li>Interfaces de aplicacoes web</li>
+                            <li>Otimizacao de performance</li>
+                            <li>Acessibilidade (WCAG)</li>
+                            <li>Animacoes e microinteracoes</li>
+                        </ul>
+                        <div class="service-tags" style="margin-top: 28px;">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>React</span>
+                            <span>TypeScript</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card fade-in" style="padding: 44px;">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                <line x1="8" y1="21" x2="16" y2="21"></line>
+                                <line x1="12" y1="17" x2="12" y2="21"></line>
+                            </svg>
+                        </div>
+                        <h3>Desenvolvimento Backend</h3>
+                        <p style="margin-bottom: 24px;">APIs bem documentadas, bancos de dados estruturados com cuidado e sistemas que aguentam crescer. Nada de gambiarras que viram problema depois.</p>
+                        <p style="margin-bottom: 24px;">Priorizo seguranca, escalabilidade e codigo que outros devs conseguem entender. Integracao com servicos externos, autenticacao, processamento de dados - o que seu sistema precisar.</p>
+                        <h4 style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 12px; font-weight: 500;">O que inclui:</h4>
+                        <ul style="color: var(--text-secondary); font-size: 0.95rem; line-height: 2;">
+                            <li>APIs RESTful e GraphQL</li>
+                            <li>Modelagem de banco de dados</li>
+                            <li>Autenticacao e autorizacao</li>
+                            <li>Integracoes com terceiros</li>
+                            <li>Documentacao tecnica</li>
+                        </ul>
+                        <div class="service-tags" style="margin-top: 28px;">
+                            <span>Node.js</span>
+                            <span>Python</span>
+                            <span>PostgreSQL</span>
+                            <span>MongoDB</span>
+                            <span>Redis</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card fade-in" style="padding: 44px;">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="3"></circle>
+                                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+                            </svg>
+                        </div>
+                        <h3>Automacao e Sistemas</h3>
+                        <p style="margin-bottom: 24px;">Processos manuais consomem tempo e geram erro. Automatizo tarefas repetitivas e crio sistemas que fazem o trabalho por voce.</p>
+                        <p style="margin-bottom: 24px;">De scripts simples a sistemas complexos, o foco e sempre o mesmo: eliminar retrabalho e dar mais tempo pra voce focar no que importa.</p>
+                        <h4 style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 12px; font-weight: 500;">O que inclui:</h4>
+                        <ul style="color: var(--text-secondary); font-size: 0.95rem; line-height: 2;">
+                            <li>Automacao de processos</li>
+                            <li>Integracao entre sistemas</li>
+                            <li>Dashboards e relatorios</li>
+                            <li>Bots e scrapers</li>
+                            <li>Migracao de dados</li>
+                        </ul>
+                        <div class="service-tags" style="margin-top: 28px;">
+                            <span>Python</span>
+                            <span>Node.js</span>
+                            <span>APIs</span>
+                            <span>Webhooks</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card fade-in" style="padding: 44px;">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                                <path d="M2 17l10 5 10-5"></path>
+                                <path d="M2 12l10 5 10-5"></path>
+                            </svg>
+                        </div>
+                        <h3>Projetos Full Stack</h3>
+                        <p style="margin-bottom: 24px;">Quando voce precisa de uma solucao completa, do zero ao deploy. Um unico responsavel por todas as camadas significa menos ruido e mais resultado.</p>
+                        <p style="margin-bottom: 24px;">Planejo a arquitetura, desenvolvo front e back, configuro infraestrutura e entrego funcionando. Suporte e manutencao inclusos no periodo acordado.</p>
+                        <h4 style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 12px; font-weight: 500;">O que inclui:</h4>
+                        <ul style="color: var(--text-secondary); font-size: 0.95rem; line-height: 2;">
+                            <li>Planejamento e arquitetura</li>
+                            <li>Desenvolvimento completo</li>
+                            <li>Deploy e configuracao</li>
+                            <li>Testes e QA</li>
+                            <li>Suporte pos-lancamento</li>
+                        </ul>
+                        <div class="service-tags" style="margin-top: 28px;">
+                            <span>Full Stack</span>
+                            <span>DevOps</span>
+                            <span>CI/CD</span>
+                            <span>Cloud</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section style="background: var(--bg-secondary);">
+            <div class="container">
+                <div class="section-header fade-in" style="text-align: center; max-width: 600px; margin: 0 auto 60px;">
+                    <h2>Como funciona</h2>
+                    <p style="margin: 0 auto;">Processo direto, sem burocracia desnecessaria. Voce sabe exatamente o que esperar em cada etapa.</p>
+                </div>
+                <div class="services-grid" style="grid-template-columns: repeat(4, 1fr);">
+                    <div class="fade-in" style="text-align: center;">
+                        <div style="width: 48px; height: 48px; background: rgba(74, 125, 255, 0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; color: var(--accent); font-weight: 600;">1</div>
+                        <h3 style="font-size: 1rem; margin-bottom: 8px;">Conversa inicial</h3>
+                        <p style="font-size: 0.9rem;">Entendo o que voce precisa e avalio se consigo ajudar.</p>
+                    </div>
+                    <div class="fade-in" style="text-align: center;">
+                        <div style="width: 48px; height: 48px; background: rgba(74, 125, 255, 0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; color: var(--accent); font-weight: 600;">2</div>
+                        <h3 style="font-size: 1rem; margin-bottom: 8px;">Proposta</h3>
+                        <p style="font-size: 0.9rem;">Escopo, prazo e valor definidos. Sem surpresas.</p>
+                    </div>
+                    <div class="fade-in" style="text-align: center;">
+                        <div style="width: 48px; height: 48px; background: rgba(74, 125, 255, 0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; color: var(--accent); font-weight: 600;">3</div>
+                        <h3 style="font-size: 1rem; margin-bottom: 8px;">Desenvolvimento</h3>
+                        <p style="font-size: 0.9rem;">Atualizacoes regulares e acesso ao progresso em tempo real.</p>
+                    </div>
+                    <div class="fade-in" style="text-align: center;">
+                        <div style="width: 48px; height: 48px; background: rgba(74, 125, 255, 0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; color: var(--accent); font-weight: 600;">4</div>
+                        <h3 style="font-size: 1rem; margin-bottom: 8px;">Entrega</h3>
+                        <p style="font-size: 0.9rem;">Projeto no ar com documentacao e suporte inicial.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <div class="contact-wrapper" style="align-items: center;">
+                    <div class="fade-in">
+                        <h2>Pronto para comecar?</h2>
+                        <p style="margin-top: 16px; font-size: 1.1rem;">Me conta sobre seu projeto. Respondo em ate 24 horas.</p>
+                    </div>
+                    <div class="fade-in" style="text-align: right;">
+                        <a href="contact.html" class="btn btn-primary">Solicitar orcamento</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>2024 dev.studio. Todos os direitos reservados.</p>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="services.html">Servicos</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="contact.html">Contato</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="js/animations.js"></script>
+</body>
+</html>
